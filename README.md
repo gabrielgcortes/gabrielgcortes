@@ -54,7 +54,7 @@ Open to remote or on-site roles at companies like Amazon, Intel, IBM, Oracle and
 
 ## Projects
 
-### [Flixy](https://github.com/gabrielgcortes/Video-streaming) — Video Streaming Platform
+### [Flixy](https://github.com/gabrielgcortes/Video-streaming) — Video Streaming Platform · [Live](https://flixy.ddns.net)
 YouTube-style platform built to run on a Raspberry Pi with limited hardware. Features HLS video streaming, Redis-based upload queues, direct S3 uploads via presigned URLs, a Django moderation panel and a Power BI analytics dashboard.
 
 `Django` `PostgreSQL` `Redis` `AWS S3` `HLS` `Docker`
